@@ -1,0 +1,31 @@
+// Prisoner Management System
+digraph {
+	A [label=Start]
+	B [label="Initialize Window and Frames"]
+	C [label="Create Input Fields"]
+	D [label="Add Buttons"]
+	E [label="Database Operations"]
+	F [label="Run Main Loop"]
+	G [label=End]
+	A -> B
+	B -> C
+	C -> D
+	D -> E
+	E -> F
+	F -> G
+	subgraph cluster_db {
+		node [color=white style=filled]
+		color=lightgrey style=filled
+		EA [label=Insert]
+		EB [label=Update]
+		EC [label=Delete]
+		ED [label=Fetch]
+		EE [label=Search]
+		E -> EA
+		E -> EB
+		E -> EC
+		E -> ED
+		E -> EE
+		label="Database Operations"
+	}
+}
