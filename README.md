@@ -1,4 +1,4 @@
-# Criminal-management-system
+# Prisoner Management System
 
 insert values in login table 
 
