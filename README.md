@@ -1,6 +1,5 @@
 # Prisoner Management System
 
-# Prisoner Management System
 
 ## Overview
 
